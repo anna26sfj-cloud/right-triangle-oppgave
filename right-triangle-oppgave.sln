@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "right-triangle-oppgave", "right-triangle-oppgave.csproj", "{3453AEB4-C7BF-BD50-162C-7E350701D981}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3453AEB4-C7BF-BD50-162C-7E350701D981}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3453AEB4-C7BF-BD50-162C-7E350701D981}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3453AEB4-C7BF-BD50-162C-7E350701D981}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3453AEB4-C7BF-BD50-162C-7E350701D981}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92E422EC-FACF-4063-AF5D-5E28E7B08B67}
+	EndGlobalSection
+EndGlobal
